@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, YASHHHHHHHHH</title>
+
+<!-- ===================================================================
+     FONTS
+     Display face: Cormorant Garamond (elegant serif, headline "Yashhhhh")
+     Body face:    Jost (clean geometric sans)
+     Utility face: Space Mono (date / labels)
+=================================================================== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Jost:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ambient gold particles drifting behind everything -->
+<canvas id="ambient-canvas"></canvas>
+
+<!-- Confetti fires on load + on the "Celebrate" button -->
+<canvas id="confetti-canvas"></canvas>
+
+<main class="stage">
+
+  <!-- ============================================================
+       HERO
+       CUSTOMIZE: change the name in .hero-name, the date label,
+       and the subtitle line below.
+  ============================================================= -->
+  <section class="hero">
+    <p class="eyebrow">A LITTLE SOMETHING FOR</p>
+    <h1 class="hero-name">YASHHHH</h1>
+    <p class="hero-date"><span class="dot"></span> MAY 16TH <span class="dot"></span></p>
+    <p class="hero-subtitle">One more year wiser, one more year loved. Scroll down &mdash; there's a card, and a gift, waiting for you.</p>
+    <button id="celebrate-btn" class="btn-gold">Celebrateee 🎉</button>
+    <div class="scroll-hint">↓ scroll</div>
+  </section>
+
+  <!-- ============================================================
+       CARD CENTERPIECE — wax-seal envelope
+       CUSTOMIZE: replace the paragraph text inside #letter-message
+       with your own words / inside jokes for Yash.
+  ============================================================= -->
+  <section class="card-section">
+    <p class="section-eyebrow">TAP TO OPEN</p>
+    <div class="envelope-wrap">
+      <div id="envelope" class="envelope" tabindex="0" role="button" aria-label="Open birthday card">
+        <div class="envelope-back"></div>
+        <div class="letter" id="letter">
+          <p class="letter-kicker">Dear Yash,</p>
+          <p id="letter-message">
+            Another year has rolled around, and somehow you've managed to get even better at being exactly
+            who you are &mdash; funny, kind, a little chaotic in the best way, and someone this world is
+            genuinely lucky to have. I hope this year brings you everything you're chasing and a few
+            wonderful things you didn't even know to ask for. i know we don't talk and do not even know if
+            i would ever be able to show this to you.... 
+            but i just want to tell you thatttt you areee amazingggggg anddd i always want tooo see youuu
+            happyyyyyyyy anddd successful in life, i have a lot more to sayyyyy buttt justttt be happyy plsss
+          </p>
+          <p class="letter-message-2">
+            Here's to more laughs, more wishessss, and many more birthdays wishedd the wayyy i did 
+            andd i hopeee sbseee pehlee maineee hi wishhh kiyaaa ho bcuzz i swear i waited for so 
+            longggg to do thisss Happy Birthday, YASHHHHHHHHH.
+          </p>
+          <p class="letter-sign">— withhhhh loveeee, alwaysssss</p>
+        </div>
+        <div class="envelope-front">
+          <div class="envelope-flap"></div>
+          <div class="wax-seal" id="wax-seal">
+            <svg viewBox="0 0 100 100" width="56" height="56">
+              <circle cx="50" cy="50" r="46" fill="url(#seal-gradient)"/>
+              <defs>
+                <radialGradient id="seal-gradient" cx="35%" cy="30%" r="75%">
+                  <stop offset="0%" stop-color="#f4d78a"/>
+                  <stop offset="55%" stop-color="#c9973a"/>
+                  <stop offset="100%" stop-color="#8a611f"/>
+                </radialGradient>
+              </defs>
+              <text x="50" y="60" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="38" fill="#3a2708">Y</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="hint-text" id="envelope-hint">click the seal to break it open</p>
+  </section>
+
+  <!-- ============================================================
+       GIFT INTERACTION
+       CUSTOMIZE: change the hidden message in #gift-message,
+       and the reveal image if you'd like one (see comment inline).
+  ============================================================= -->
+  <section class="gift-section">
+    <p class="section-eyebrow">ONE MORE THING</p>
+    <h2 class="section-title">A small surprise</h2>
+
+    <div class="gift-wrap">
+      <div id="gift" class="gift" tabindex="0" role="button" aria-label="Open gift">
+        <div class="gift-lid">
+          <div class="gift-ribbon-h"></div>
+        </div>
+        <div class="gift-box">
+          <div class="gift-ribbon-v"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gift-reveal" id="gift-reveal">
+      <!-- CUSTOMIZE: swap this emoji/heading and the message paragraph -->
+      <p class="gift-reveal-emoji">✨</p>
+      <h3>Surprise!</h3>
+      <p id="gift-message">
+        This whole page is your gift &mdash; built just for you, with zero grudgessss for youu.
+        bassss ziyadaaa hawa mai nhi urna i am a coder and ye sb buht asan hai mere liyeee to
+        ziyadaaa special feel krny ki zarurat nhii haiii. Go have the best day, Yash.
+      </p>
+      <!-- To add a photo instead of/alongside the message:
+           <img src="your-photo.jpg" alt="A memory with Yash" class="gift-photo"> -->
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>made with care, for Yash &middot; May 16</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
